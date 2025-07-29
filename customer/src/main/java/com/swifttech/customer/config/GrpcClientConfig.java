@@ -10,13 +10,15 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class GrpcClientConfig {
 
-    //TODO: parse this value correctly without hardcoding the values.
-    @Value("${service.url.beneficiary}")
-    private String beneficiaryBaseUrl;
+    @Value("${service.url.grpc.beneficiary.address}")
+    private String address;
+
+    @Value("${service.url.grpc.beneficiary.port}")
+    private int port;
 
     @Bean
     public ManagedChannel beneficiaryChannel() {
-        return ManagedChannelBuilder.forAddress("localhost", 9090)
+        return ManagedChannelBuilder.forAddress(address, port)
                 .usePlaintext()
                 .build();
     }

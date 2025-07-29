@@ -18,7 +18,7 @@ public class BeneficiaryCommunicationRestAdapter implements BeneficiaryCommunica
 
     private final WebClient webClient;
 
-    @Value("${service.url.beneficiary}")
+    @Value("${service.url.rest.beneficiary}")
     private String baseUrl;
 
     @Override
