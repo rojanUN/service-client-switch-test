@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: Beneficiary
+  datasource:
+    url: jdbc:postgresql://localhost:5432/beneficiaryDb
+    username: postgres
+    password: root
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+server:
+  port: 8081
+grpc:
+  server:
+    port: 9090

@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: Customer
+  datasource:
+    url: jdbc:postgresql://localhost:5432/customerDb
+    username: postgres
+    password: root
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+service-client:
+  type: grpc
+service:
+  url:
+    beneficiary: http://localhost:8081
