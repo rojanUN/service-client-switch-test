@@ -8,6 +8,8 @@ import com.swifttech.beneficiary.service.BeneficiaryService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
+import java.util.List;
+
 @Service
 @RequiredArgsConstructor
 public class BeneficiaryServiceImpl implements BeneficiaryService {
@@ -24,5 +26,10 @@ public class BeneficiaryServiceImpl implements BeneficiaryService {
         beneficiaryRepository.save(beneficiary);
 
         return new GlobalResponse(beneficiary.getEmail(), "beneficiary created");
+    }
+
+    @Override
+    public List<BeneficiaryEntity> getBeneficiaries() {
+        return beneficiaryRepository.findAll();
     }
 }

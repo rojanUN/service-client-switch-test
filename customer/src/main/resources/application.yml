@@ -11,7 +11,7 @@ spring:
       ddl-auto: update
     show-sql: true
 service-client:
-  type: rest
+  type: grpc
 service:
   url:
     rest:
@@ -19,4 +19,4 @@ service:
     grpc:
       beneficiary:
         address: localhost
-        port: 9090
+        port: 9091

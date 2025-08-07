@@ -3,8 +3,11 @@ syntax = "proto3";
 option java_multiple_files = true;
 option java_package = "com.swifttech";
 
+import "google/protobuf/any.proto";
+
 service BeneficiaryService {
   rpc createBeneficiary (CreateBeneficiaryRequest) returns (GlobalResponse);
+  rpc getBeneficiaries (EmptyRequest) returns (GlobalResponse);
 }
 
 message CreateBeneficiaryRequest {
@@ -13,6 +16,22 @@ message CreateBeneficiaryRequest {
   string password = 3;
 }
 
+message EmptyRequest {
+
+}
+
 message GlobalResponse {
-  string message = 1;
+  google.protobuf.Any data = 1;
+  string message = 2;
+}
+
+message Beneficiary {
+  string name = 1;
+  string email = 2;
+  string password = 3;
+}
+
+
+message BeneficiaryList {
+  repeated Beneficiary beneficiaries = 1;
 }

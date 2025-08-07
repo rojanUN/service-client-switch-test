@@ -25,6 +25,9 @@ repositories {
 }
 
 dependencies {
+
+    implementation project(':beneficiary')
+
     implementation 'org.springframework.boot:spring-boot-starter-web'
     implementation 'org.springframework.boot:spring-boot-starter-webflux'
     implementation 'org.postgresql:postgresql:42.7.7'

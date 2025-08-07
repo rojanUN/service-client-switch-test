@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.38/57f8f5e02e92a30fd21b80cbd426a4172b5f8e29/lombok-1.18.38.jar" />
+        </processorPath>
+        <module name="service-client.beneficiary.main" />
+        <module name="service-client.customer.main" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel target="21">
+      <module name="beneficiary" target="21" />
+      <module name="beneficiary.main" target="21" />
+      <module name="beneficiary.test" target="21" />
+      <module name="customer" target="21" />
+      <module name="customer.main" target="21" />
+      <module name="customer.test" target="21" />
+      <module name="microservice-serviceclient-testing" target="21" />
+      <module name="microservice-serviceclient-testing.beneficiary" target="21" />
+      <module name="microservice-serviceclient-testing.beneficiary.main" target="21" />
+      <module name="microservice-serviceclient-testing.beneficiary.test" target="21" />
+      <module name="microservice-serviceclient-testing.customer" target="21" />
+      <module name="microservice-serviceclient-testing.customer.main" target="21" />
+      <module name="microservice-serviceclient-testing.customer.test" target="21" />
+      <module name="microservice-serviceclient-testing.main" target="21" />
+      <module name="microservice-serviceclient-testing.test" target="21" />
+      <module name="test-service" target="21" />
+      <module name="test-service.main" target="21" />
+      <module name="test-service.test" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="beneficiary" options="-parameters" />
+      <module name="beneficiary.main" options="-parameters" />
+      <module name="beneficiary.test" options="-parameters" />
+      <module name="customer" options="-parameters" />
+      <module name="customer.main" options="-parameters" />
+      <module name="customer.test" options="-parameters" />
+      <module name="microservice-serviceclient-testing" options="-parameters" />
+      <module name="microservice-serviceclient-testing.beneficiary" options="-parameters" />
+      <module name="microservice-serviceclient-testing.beneficiary.main" options="-parameters" />
+      <module name="microservice-serviceclient-testing.beneficiary.test" options="-parameters" />
+      <module name="microservice-serviceclient-testing.customer" options="-parameters" />
+      <module name="microservice-serviceclient-testing.customer.main" options="-parameters" />
+      <module name="microservice-serviceclient-testing.customer.test" options="-parameters" />
+      <module name="microservice-serviceclient-testing.main" options="-parameters" />
+      <module name="microservice-serviceclient-testing.test" options="-parameters" />
+      <module name="service-client.beneficiary" options="-parameters" />
+      <module name="service-client.beneficiary.main" options="-parameters" />
+      <module name="service-client.beneficiary.test" options="-parameters" />
+      <module name="service-client.customer" options="-parameters" />
+      <module name="service-client.customer.main" options="-parameters" />
+      <module name="service-client.customer.test" options="-parameters" />
+      <module name="test-service" options="-parameters" />
+      <module name="test-service.main" options="-parameters" />
+      <module name="test-service.test" options="-parameters" />
+    </option>
+  </component>
+</project>
